@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Personal Website</title>
+</head>
+<body>
+
+<header>
+    <h1>Your Name</h1>
+    <p>Your Course</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#favorites">Favorites</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <img src="myphoto.jpg" width="200">
+    <p>This is me.</p>
+</section>
+
+<section id="hobbies">
+    <h2>Hobbies</h2>
+    <ul>
+        <li>Gaming</li>
+        <li>Coding</li>
+    </ul>
+</section>
+
+<section id="favorites">
+    <h2>Favorite Websites</h2>
+    <ol>
+        <li><a href="https://google.com">Google</a></li>
+        <li><a href="https://youtube.com">YouTube</a></li>
+    </ol>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: sample@email.com</p>
+</section>
+
+</body>
+</html>
